@@ -1,7 +1,4 @@
-Perfect bhai 💼🔥
-Yeh raha ek **high-level, recruiter-focused, professional GitHub README** — thoda corporate tone me, impact strong rahega:
 
----
 
 # CSS3 Fundamentals & Practical Implementation
 
