@@ -1,0 +1,35 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: black;
+    color: white;
+}
+.container {
+    display: grid;
+    height: 800px;
+    width: 800px;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr ;
+    gap: 15px;
+    padding: 5px;
+
+}
+
+.box {
+    background-color: blue;
+}
+.sidebar{
+    grid-row: 1/4;
+}
+.header1{
+    grid-column: 2/4;
+}
+
+.content3{
+    grid-row: 2/4;
+    grid-column: 4/5;
+}

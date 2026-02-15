@@ -1,0 +1,127 @@
+/* element selector
+h1{
+    background-color: blue;
+}
+
+
+
+class selector
+.first{
+    background-color: red;
+}
+
+
+id selector
+#second{
+    background-color: yellow;
+}
+
+
+
+group selector
+h1, .first,#second{
+    background-color: green;
+}
+
+
+
+* colors selectors in css
+
+
+rgb  
+h1{
+    background-color: rgb(7, 7, 131);
+}
+
+
+
+rgba-red green blue alpha
+h1{
+    background-color: rgba(0, 0, 204, 0.565);
+}
+
+
+
+hsl-hue saturation lightness
+h1{
+    background-color: hsl(0, 0, 4, 0.565);
+}
+
+
+
+hexadecimal
+h1{
+    background-color: #639747;
+} */
+
+
+
+
+/* px
+h1{
+    font-size: 25px;
+} */
+
+
+
+ /* em 
+ h1{
+    font-size: 1em;
+ } */
+
+ /* rem 
+ h1{
+    font-size: 2rem;
+ } */
+
+
+/* 
+ vh
+ h1{
+    font-size: 1vh;
+ } */
+/* 
+
+ vw 
+ h1{
+    font-size: 1vw;
+ } */
+
+
+ /* %
+h1{
+    font-size: 50%;
+} */
+
+
+
+/* font style 
+h1{
+    font-style: italic;
+} */
+
+
+
+/* font weight 
+h1{
+    font-weight: 500;
+} */
+
+
+/* font size
+h1{
+    font-size: 20px;
+} */
+
+/* 
+font family
+h1{
+    font-family: sans-serif;
+} */
+
+
+/* font shorthand */
+
+h1{
+    font: italic 500 20px sans-serif;
+}
